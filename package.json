@@ -1,0 +1,19 @@
+{
+  "name": "caht-gpt-clone",
+  "version": "1.0.0",
+  "description": "chat-gpt-clone",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikithaDevasoth/CHATGPT.git"
+  },
+  "author": "Nikitha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NikithaDevasoth/CHATGPT/issues"
+  },
+  "homepage": "https://github.com/NikithaDevasoth/CHATGPT#readme"
+}
